@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My hobbies</title>
+<meta name="description" content="A homepage about hobbies: music and the outdoors.">
+<style>
+:root{color-scheme:light;--red:#d8372a;--deep:#3a1210;--milk:#fff;--foam:#f6c9b4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--milk);color:var(--deep);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,68px);font-weight:800}
+h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+h3{font-size:23px}
+p{margin:14px 0 0;max-width:60ch}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+header,section,footer{padding-inline:max(5vw,18px)}
+.in{max-width:1160px;margin:auto}
+header{background:var(--red);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-block:12px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+nav a:first-child{margin-right:auto;font-size:20px;font-weight:800}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center}
+.hero svg{display:block;width:100%;height:auto}
+.hero .txt{padding-block:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;padding:0 22px;background:#fff;color:var(--deep);font-weight:700;text-decoration:none;border-radius:6px}
+section{padding-block:clamp(48px,7vw,88px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px}
+.two p:first-child{margin-top:0}
+#hobbies{background:var(--foam)}
+#music{margin-top:32px;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+#music svg,#outdoors svg{display:block;width:100%;max-width:440px;height:auto}
+#hobbies h3{font-size:clamp(26px,3.4vw,34px)}
+h4{font-size:26px;line-height:1.1;margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:0 24px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:24px}
+.pair article{margin-top:16px;padding:24px;background:#fff;border-radius:6px}
+.pair article p{margin:0}
+.out{align-items:center;margin-top:48px;padding-top:48px;border-top:2px solid var(--red);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media(max-width:680px){nav a:first-child{flex-basis:100%}.hero,.two,.pair,.out,#music{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero .txt{padding-block:20px 0}.out svg{order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="in">
+<nav aria-label="Main menu"><a href="#start">instantkaffee</a><a href="#hobbies">Hobbies</a><a href="#music">Music</a><a href="#outdoors">Outdoors</a></nav>
+<div class="hero" id="start">
+<div class="txt">
+<h1>Hi, welcome.</h1>
+<p>This is where I share my hobbies: music and the outdoors.</p>
+<a class="btn" href="#hobbies">See my hobbies</a>
+</div>
+<svg viewBox="0 0 560 480" role="img" aria-label="Drawing of a steaming cup of coffee">
+<defs><clipPath id="c"><path d="M110 210h300c0 120-42 190-90 190H200c-48 0-90-70-90-190z"/></clipPath></defs>
+<circle cx="290" cy="240" r="222" fill="#e9584a"/>
+<g fill="none" stroke="#f6c9b4" stroke-width="15" stroke-linecap="round"><path d="M195 145c-26-34 26-52 0-92"/><path d="M262 135c-28-40 28-62 0-108"/><path d="M329 145c-26-34 26-52 0-92"/></g>
+<ellipse cx="275" cy="418" rx="225" ry="32" fill="#8f1f18"/>
+<ellipse cx="260" cy="402" rx="205" ry="28" fill="#fff"/>
+<ellipse cx="260" cy="398" rx="130" ry="15" fill="#e5cfc6"/>
+<path d="M398 240c90-22 104 98-26 104" fill="none" stroke="#e5cfc6" stroke-width="25" stroke-linecap="round"/>
+<path d="M110 210h300c0 120-42 190-90 190H200c-48 0-90-70-90-190z" fill="#fff"/>
+<path clip-path="url(#c)" d="M335 200h90v210H255c60-40 82-110 80-210z" fill="#e5cfc6"/>
+<ellipse cx="260" cy="210" rx="150" ry="33" fill="#fff"/>
+<ellipse cx="260" cy="213" rx="134" ry="25" fill="#3a1210"/>
+<path d="M150 208c45-24 140-24 190-8-55-3-130-2-190 8z" fill="#8a4a30"/>
+</svg>
+</div>
+</div>
+</header>
+<main>
+<section id="hobbies"><div class="in"><h2>Hobbies</h2>
+<div class="two" id="music">
+<svg viewBox="0 0 440 400" role="img" aria-label="Drawing of a vinyl record in its sleeve">
+<path d="M20 60h270v290H20z" fill="#8f1f18"/>
+<circle cx="275" cy="195" r="140" fill="#3a1210"/>
+<g fill="none" stroke="#70403a" stroke-width="2"><circle cx="275" cy="195" r="122"/><circle cx="275" cy="195" r="104"/><circle cx="275" cy="195" r="86"/><circle cx="275" cy="195" r="68"/></g>
+<circle cx="275" cy="195" r="46" fill="#d8372a"/><circle cx="275" cy="195" r="7" fill="#f6c9b4"/>
+<path d="M12 48h248v294H12z" fill="#d8372a"/><path d="M248 48h12v294h-12z" fill="#b52a1f"/>
+<g fill="#fff"><ellipse cx="96" cy="245" rx="27" ry="20" transform="rotate(-18 96 245)"/><ellipse cx="182" cy="225" rx="27" ry="20" transform="rotate(-18 182 225)"/><path d="M111 134l98-24v31l-98 24z"/><path d="M111 140h11v103h-11zM198 118h11v105h-11z"/></g>
+</svg>
+<div><h3>Music</h3>
+<p>I’m not a professional musician. I’m a happy amateur who dabbles in music. Here I share pieces and composition techniques.</p>
+<p class="jump"><a href="#my-music">My music</a><a href="#techniques">Composition techniques</a></p>
+</div></div>
+<div class="pair">
+<div id="my-music"><h4>My music</h4>
+<article><p>Coming soon.</p></article></div>
+<div id="techniques"><h4>Composition techniques</h4>
+<article><p>Coming soon.</p></article></div>
+</div>
+<div class="two out" id="outdoors">
+<div><h3>Outdoors</h3>
+<p class="jump"><a href="#hiking">Hiking</a><a href="#biking">Biking</a></p></div>
+<svg viewBox="0 0 440 340" role="img" aria-label="Drawing of a bicycle beside a trail leading into the mountains">
+<defs><clipPath id="h"><path d="M12 12h416v316H12z"/></clipPath></defs>
+<g clip-path="url(#h)">
+<path d="M12 12h416v316H12z" fill="#e9584a"/>
+<circle cx="335" cy="88" r="38" fill="#fff"/>
+<path d="M12 230L110 120l70 70 60-50 188 110v80H12z" fill="#d8372a"/>
+<path d="M60 270L215 62l165 208z" fill="#8f1f18"/>
+<path d="M215 62l165 208H240l-14-90z" fill="#6b1814"/>
+<path d="M215 62l-44 59 24-7 18 16 20-14 25 1z" fill="#fff"/>
+<path d="M12 250c90-40 190-30 260-8s110 12 156-4v90H12z" fill="#3a1210"/>
+<path d="M150 328c30-30 110-30 90-52-14-16-60-10-42-38 6 24 74 14 86 40 12 28-50 28-62 50z" fill="#f6c9b4"/>
+<path d="M334 296v-66" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<path d="M306 222h58l16 13-16 13h-58z" fill="#fff"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="58" cy="290" r="21"/><circle cx="122" cy="290" r="21"/><path d="M58 290l18-32h34l-22 32zM88 290l-15-40M66 250h14M122 290l-15-46h12"/></g>
+</g></svg>
+</div>
+<div class="pair">
+<div id="hiking"><h4>Hiking</h4>
+<article><p>Coming soon.</p></article></div>
+<div id="biking"><h4>Biking</h4>
+<article><p>Coming soon.</p></article></div>
+</div>
+</div></section>
+</main>
+</body>
+</html>
