@@ -38,11 +38,12 @@ h4{font-size:26px;line-height:1.1;margin:0}
 .jump{display:flex;flex-wrap:wrap;gap:0 24px}
 .jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:24px}
-.pair article,.sci article{margin-top:16px;padding:24px;background:#fff;border-radius:6px}
-.pair article p,.sci article p{margin:0}
+.pair article{margin-top:16px;padding:24px;background:#fff;border-radius:6px}
+.pair article p{margin:0}
 .out{align-items:center;margin-top:48px;padding-top:48px;border-top:2px solid var(--red);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
 .sci{align-items:center;margin-top:48px;padding-top:48px;border-top:2px solid var(--red);grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
-@media(max-width:680px){nav a:first-child{flex-basis:100%}.hero,.two,.pair,.out,.sci,#music{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero .txt{padding-block:20px 0}.out svg{order:-1}}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:680px){nav a:first-child{flex-basis:100%}.hero,.two,.pair,.three,.out,.sci,#music{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero .txt{padding-block:20px 0}.out svg{order:-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -130,6 +131,14 @@ h4{font-size:26px;line-height:1.1;margin:0}
 <circle cx="340" cy="120" r="15" fill="#d8372a"/>
 </svg>
 <div><h3>Science</h3>
+<p class="jump"><a href="#data-science">Data Science</a><a href="#natural-sciences">Natural Sciences</a><a href="#computer-science">Computer Science</a></p></div>
+</div>
+<div class="pair three">
+<div id="data-science"><h4>Data Science</h4>
+<article><p>Coming soon.</p></article></div>
+<div id="natural-sciences"><h4>Natural Sciences</h4>
+<article><p>Coming soon.</p></article></div>
+<div id="computer-science"><h4>Computer Science</h4>
 <article><p>Coming soon.</p></article></div>
 </div>
 </div></section>
