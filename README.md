@@ -1,5 +1,5 @@
 # My hobbies
 
-A homepage about hobbies: music and the outdoors.
+A homepage about hobbies: music, the outdoors and science.
 
 **Website:** https://instantkaffee.github.io
