@@ -97,6 +97,11 @@ h4{font-size:26px;line-height:1.1;margin:0}
 </div></div>
 <div class="pair">
 <div id="my-music"><h4>My music</h4>
+<article><h5>Proteus – for seven instruments and drums</h5>
+<p>A jazz-rock piece in 7/8, inspired by Frank Zappa. One five-note cell keeps changing its shape, like the sea god the piece is named after.</p>
+<a class="video" href="https://youtu.be/HaO1_Ry-ECc" data-id="HaO1_Ry-ECc" aria-label="Play Proteus – for seven instruments and drums"><img src="proteus.jpg" width="1280" height="720" alt=""><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#d8372a"/><path d="M32 23l28 17-28 17z" fill="#fff"/></svg></a>
+<p class="note">Plays from YouTube once you press play.</p>
+<p class="jump files"><a href="proteus-score.pdf">Score (PDF)</a><a href="proteus-composition-notes.pdf">Composition notes (PDF)</a></p></article>
 <article><h5>Orpheus – for piano</h5>
 <p>A minimalist piano piece in six continuous parts. It begins veiled and searching, rears up once, and fades to a single note.</p>
 <a class="video" href="https://youtu.be/a76IGHPVdpI" data-id="a76IGHPVdpI" aria-label="Play Orpheus – for piano"><img src="orpheus.jpg" width="1280" height="720" alt=""><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#d8372a"/><path d="M32 23l28 17-28 17z" fill="#fff"/></svg></a>
@@ -159,7 +164,7 @@ document.querySelectorAll('.video').forEach(a=>a.addEventListener('click',e=>{
   const box=document.createElement('div'),f=document.createElement('iframe');
   box.className='video';
   f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1';
-  f.title='Orpheus – for piano';
+  f.title=a.getAttribute('aria-label').replace('Play ','');
   f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.allowFullscreen=true;
   f.referrerPolicy='strict-origin-when-cross-origin';
